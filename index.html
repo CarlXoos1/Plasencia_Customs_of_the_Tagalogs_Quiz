@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Plasencia Quiz: Customs of the Tagalogs</title>
+<meta name="description" content="A 65-question study quiz based on Juan de Plasencia’s Customs of the Tagalogs (1589): Tagalog society, laws, inheritance, worship, burials, and superstitions.">
+<link rel="canonical" href="https://plasencia-customs-of-the-tagalogs-quiz.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plasencia Quiz">
+<meta property="og:title" content="Plasencia Quiz: Customs of the Tagalogs">
+<meta property="og:description" content="A 65-question study quiz based on Juan de Plasencia’s Customs of the Tagalogs (1589).">
+<meta property="og:url" content="https://plasencia-customs-of-the-tagalogs-quiz.onrender.com/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Plasencia Quiz: Customs of the Tagalogs">
+<meta name="twitter:description" content="A 65-question study quiz based on Juan de Plasencia’s Customs of the Tagalogs (1589).">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --u:8px;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --bg:hsla(210,60%,97%,1);
+  --surface:hsla(225,50%,92%,1);
+  --paper:hsla(0,0%,100%,.78);
+  --accent:hsla(14,90%,76%,1);
+  --accent-soft:hsla(14,90%,76%,.28);
+  --ink:hsla(225,30%,22%,1);
+  --mute:hsla(225,14%,42%,1);
+  --line:hsla(225,30%,22%,.12);
+  --ok:hsla(145,50%,84%,1);
+  --bad:hsla(355,75%,88%,1);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:calc(var(--u)*3);scroll-behavior:smooth;background:var(--bg)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Nunito,system-ui,sans-serif}
+.page{max-width:calc(var(--u)*90);margin:0 auto;padding:calc(var(--u)*4) calc(var(--u)*2) calc(var(--u)*8)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;margin:0;line-height:1.25}
+h1{font-size:clamp(28px,7vw,40px)}
+h2{font-size:24px}
+.masthead{margin-bottom:calc(var(--u)*3);animation:rise .6s var(--ease) both}
+.masthead p{margin:var(--u) 0 0;color:var(--mute)}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(calc(var(--u)*17),1fr));gap:var(--u);margin-bottom:calc(var(--u)*3);animation:rise .6s var(--ease) .1s both}
+.tab{font:700 15px/1.25 Nunito,sans-serif;color:var(--ink);background:var(--surface);border:0;border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.5) calc(var(--u)*2);min-height:calc(var(--u)*7);cursor:pointer;text-align:left;transition:background .3s var(--ease),transform .3s var(--ease)}
+.tab small{display:block;font-weight:600;color:var(--mute)}
+.tab:hover{transform:translateY(calc(var(--u)*-.5))}
+.tab[aria-current="true"]{background:var(--accent)}
+.tab[aria-current="true"] small{color:var(--ink)}
+.summary{background:var(--surface);border-radius:calc(var(--u)*3);padding:calc(var(--u)*3);margin-bottom:calc(var(--u)*3);animation:rise .5s var(--ease) both}
+.summary[hidden]{display:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--u);margin:calc(var(--u)*2) 0}
+.stat{background:var(--paper);border-radius:calc(var(--u)*2);padding:calc(var(--u)*2) var(--u);text-align:center;font-weight:600;color:var(--mute)}
+.stat strong{display:block;font:700 32px/1.25 Fraunces,Georgia,serif;color:var(--ink)}
+.stat.ok{background:var(--ok)}
+.stat.bad{background:var(--bad)}
+.meter{height:calc(var(--u)*1.5);border-radius:99px;background:var(--paper);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width 1s var(--ease)}
+.verdict{margin:calc(var(--u)*2) 0 0;color:var(--mute)}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:calc(var(--u)*2);flex-wrap:wrap;margin-bottom:calc(var(--u)*2)}
+.count{margin:0;color:var(--mute);font-weight:600}
+.count b{color:var(--ink)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:calc(var(--u)*2)}
+.item{background:var(--surface);border-radius:calc(var(--u)*3);padding:calc(var(--u)*3);animation:rise .5s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{display:grid;grid-template-columns:calc(var(--u)*4) 1fr;gap:calc(var(--u)*2);align-items:start;float:left;width:100%;padding:0;margin-bottom:calc(var(--u)*2);font:700 19px/1.5 Fraunces,Georgia,serif}
+.num{display:grid;place-items:center;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;background:var(--paper);font:700 15px/1 Nunito,sans-serif}
+.choices{clear:both;display:grid;gap:var(--u)}
+.choice{position:relative;display:grid;grid-template-columns:calc(var(--u)*4) 1fr;gap:calc(var(--u)*2);align-items:center;min-height:calc(var(--u)*7);padding:var(--u) calc(var(--u)*2);background:var(--paper);border:2px solid transparent;border-radius:calc(var(--u)*2);cursor:pointer;transition:background .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}
+.choice:hover{border-color:var(--accent);transform:translateX(calc(var(--u)*.5))}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.key{display:grid;place-items:center;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;background:var(--surface);font:700 15px/1 Nunito,sans-serif;transition:background .3s var(--ease)}
+.choice:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.choice:has(input:checked) .key{background:var(--accent)}
+.choice:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.choice.is-correct{background:var(--ok);border-color:hsla(145,45%,55%,1)}
+.choice.is-wrong{background:var(--bad);border-color:hsla(355,60%,65%,1)}
+.locked .choice{cursor:default;transform:none}
+.note{margin:calc(var(--u)*2) 0 0;font-weight:700}
+.note[hidden]{display:none}
+.actions{display:flex;flex-wrap:wrap;gap:calc(var(--u)*2);margin-top:calc(var(--u)*3)}
+.btn{font:700 16px/1.5 Nunito,sans-serif;color:var(--ink);background:var(--accent);border:0;border-radius:99px;min-height:calc(var(--u)*6);padding:var(--u) calc(var(--u)*4);cursor:pointer;transition:transform .3s var(--ease),opacity .3s var(--ease),background .3s var(--ease)}
+.btn:hover:not(:disabled){transform:translateY(calc(var(--u)*-.5))}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.quiet{background:var(--surface)}
+footer{margin-top:calc(var(--u)*6);color:var(--mute);font-size:14px;text-align:center}
+@keyframes rise{from{opacity:0;transform:translateY(calc(var(--u)*2))}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1>Plasencia Quiz: Customs of the Tagalogs</h1>
+    <p>Choose a part, answer all the questions, and then submit to see your score.</p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Parts"></nav>
+  <main>
+    <section class="summary" id="summary" aria-live="polite" hidden></section>
+    <form id="quiz" novalidate></form>
+  </main>
+  <footer><p>Based on Juan de Plasencia’s <cite>Customs of the Tagalogs</cite> (1589), two relations.</p></footer>
+</div>
+<script>
+const lessons = [
+  { name: "Part 1", title: "Customs of the Tagalogs", q: [
+    ["Who were the datos in Tagalog society?", "Chiefs who governed the people and led them as captains in war", "Priests who led the worship of idols", "Slaves who served in the chief’s house", "Spanish officials who collected tribute"],
+    ["What was a barangay in its origin, according to Plasencia?", "A family of parents, children, relatives, and slaves", "A temple for sacrifices", "A market along a river", "A council of Spanish friars"],
+    ["How large was a barangay, according to the text?", "Sometimes up to a hundred houses, sometimes fewer than thirty", "Over a thousand houses", "Always exactly fifty houses", "Only a single house"],
+    ["What were the three castes besides the chiefs?", "Nobles, commoners, and slaves", "Datos, priests, and warriors", "Maharlica, timawa, and priests", "Chiefs, merchants, and farmers"],
+    ["Who were the maharlicas?", "The free-born nobles who paid no tribute but accompanied the dato in war at their own expense", "Commoners who served half of their harvest", "Slaves who could be sold", "Priests of the devil"],
+    ["Which statement describes the aliping namamahay?", "They lived in their own houses, owned their property, and could not be sold", "They served inside the master’s house and could be sold", "They were free-born nobles who paid no tribute", "They were captives of war only"],
+    ["Which statement describes the aliping sa guiguilir?", "They served in the master’s house and lands and could be sold", "They owned their land and gold", "Their children inherited their rank as commoners", "They could never be sold"],
+    ["How were the lands on the tingues (mountain ridges) held?", "Owned in common by the barangay", "Divided equally among the nobles", "Owned only by the dato", "Owned by the Spaniards"],
+    ["Why did the maharlicas of some villages, such as Pila de la Laguna, pay a hundred gantas of rice yearly to the dato?", "The dato had bought the land with his own gold from another chief", "It was a tax imposed by the Spaniards", "It was payment for being allowed to fish", "It was a fine for leaving the barangay"],
+    ["What was the minimum ransom that an aliping sa guiguilir paid to become an aliping namamahay?", "Five taels", "One tael", "Half a tael", "One hundred taels"],
+    ["What happened to the last odd pot or jar during the ransom ceremony?", "It was broken", "It was given to the master", "It was buried", "It was sold"],
+    ["Why did Plasencia stress the difference between namamahay and sa guiguilir?", "The alcaldes-mayor did not understand it, so the Indians took the children of the namamahay, treated them as sa guiguilir, and even sold them", "The two terms meant the same thing", "Only the sa guiguilir could own land", "Only the namamahay paid tribute"],
+    ["In a marriage between a maharlica and a slave, how were the children divided?", "They were divided alternately: the first, third, and fifth to the father; the second, fourth, and sixth to the mother, and so on", "All children followed the mother", "All children followed the father", "All children became free"],
+    ["What was required of a maharlica who moved to another barangay after marriage?", "A fine of one to three taels and a banquet for the barangay", "Nothing at all", "Ten slaves", "A hundred gantas of rice"],
+    ["Who judged a case when a litigant felt aggrieved by the dato’s sentence?", "An arbiter named from another village or barangay, known as a fair and just man", "The Spanish alcalde-mayor", "The catolonan", "The eldest son of the dato"],
+    ["Who was condemned to death for insulting the wife or daughter of a chief?", "A man of low birth", "Any noble", "The dato’s own slave only", "A foreign trader"],
+    ["How did people commonly become slaves through punishment?", "They could not pay a fine in gold and served the person aggrieved until it was paid", "They were born into the barangay", "They refused to join the dato’s war", "They married a maharlica"],
+    ["How did legitimate children inherit from their parents?", "Equally, apart from slight gifts such as two or three gold taels or a jewel given by the parents", "Only the eldest son inherited", "Only daughters inherited", "Everything went to the dato"],
+    ["How much did a child by an inaasava inherit compared with a legitimate child?", "One third; that is, one part against two parts for the legitimate child", "The same share", "Nothing at all", "Double the share"],
+    ["Who gave the dowry in Tagalog marriages?", "The man gave it to the woman’s parents", "The woman gave it to the man’s parents", "The dato gave it to both families", "The Spaniards provided it"],
+    ["Why did people leave an energetic dato who commanded what the religious fathers enjoined?", "They moved to other datos who protected them and did not order them about", "They joined the Spanish army", "They became priests of the devil", "They were forced to pay a fine of five taels"],
+    ["Who could fish or trade in a chief’s fisheries and river markets without paying?", "Those who belonged to the chief’s barangay or village", "Anyone who owned a boat", "Only the maharlicas of other barangays", "Only Spaniards"],
+    ["Why did Plasencia call usury a great hindrance?", "It hindered both baptism and confession", "It made the datos too rich", "It stopped the payment of tribute", "It caused wars between datos"],
+    ["What happened to an adopted child’s inheritance?", "The child inherited double of what was paid for the adoption", "The child inherited nothing", "The child inherited the same as legitimate children", "The child inherited only land"],
+    ["In a divorce before children were born, what happened if the wife left to marry another man?", "The husband received all her dowry and an equal additional amount", "The dowry was returned to her", "The husband lost half of the dowry", "The dowry went to the dato"],
+    ["What does the name barangay refer to, according to Plasencia?", "A boat, whose head became a dato", "A temple of the idols", "A market on the river", "A council of old men"],
+    ["How were different barangays related to one another?", "They were not subject to one another except in friendship and relationship", "All were ruled by one great dato", "They paid tribute to each other", "They were always at war"],
+    ["What did the dato offer the maharlicas before going to war?", "A feast, after which they divided the spoils", "A tael of gold each", "A grant of land", "Their freedom"],
+    ["Which slaves were rarely, if ever, sold?", "Those born in the master’s house", "Captives in war", "Those brought up in the harvest fields", "Those who owed a debt"],
+    ["How did those to whom a debt was owed profit from it?", "They transferred the debt to another and reduced the debtors to slavery", "They forgave the debt", "They paid the debtor half of it", "They brought it to the alcalde-mayor"],
+    ["What happened to the children and accomplices of witches?", "They became slaves of the chief", "They were put to death", "They were set free", "They became priests"],
+    ["What share of the inheritance did a child by a slave woman have?", "None, but the legitimate children were bound to free the mother and give the child something", "An equal share", "A third of the estate", "Double the share"],
+    ["What happened if a man had children only by an inaasava and none by a legitimate wife?", "The children of the inaasava inherited all", "They inherited only a third", "The nearest relatives inherited", "The dato inherited"],
+    ["What did Plasencia say about the property of unmarried women?", "They could own none, because the results of their labor went to their parents", "They owned land equally with men", "They owned only gold", "They inherited everything from the father"],
+    ["What happened to the dowry when the husband left his wife in a divorce before any children were born?", "He lost half of it, and the other half was returned to him", "He lost all of it", "He received double", "It went to the wife’s parents"]
+  ]},
+  { name: "Part 2", title: "Worship, Gods, Burials, and Superstitions", q: [
+    ["What did the word simbahan originally refer to?", "The large house of a chief used during a pandot festival", "A stone church built for sacrifices", "A burial ground", "A market on the river"],
+    ["What did the name Bathala seem to signify, according to Plasencia?", "All powerful, or maker of all things", "Patron of lovers", "Patron of the harvest", "The morning star"],
+    ["Which idol was the patron of lovers and of generation?", "Dian Masalanta", "Lacapati", "Idianale", "Tala"],
+    ["Which idols were the patrons of cultivated lands and husbandry?", "Lacapati and Idianale", "Dian Masalanta and Bathala", "Tala and Mapolon", "Balatic and Tala"],
+    ["What did the Tagalogs call the morning star?", "Tala", "Balatic", "Mapolon", "Sitan"],
+    ["What did the Tagalogs do if they met a serpent or a rat on the road?", "They took it as an evil augury and returned at once to their house", "They took it as a sign of good luck and continued", "They took it as a sign that a war was starting", "They ignored it"],
+    ["Who was the catolonan?", "A male or female priest, an honorable office held ordinarily by people of rank", "A witch who deceived by pretending to heal", "A soothsayer who predicted the future", "A slave who guarded the dead"],
+    ["Which animals were offered in sacrifice?", "Goats, fowls, and swine", "Carabaos and horses only", "Crocodiles only", "Dogs and cats"],
+    ["What was done to a girl at her first monthly course?", "Her eyes were blindfolded for four days and four nights, and then the catolonan bathed her", "She was sent away from the village", "She was made a priestess", "She was married at once"],
+    ["Who were the mangagauay?", "Witches who deceived by pretending to heal the sick", "Preachers who helped the dying", "Soothsayers who predicted the future", "Men inclined toward the nature of women"],
+    ["What was the office of the sonat?", "A preacher who helped a person to die and predicted the salvation or condemnation of the soul", "A witch who killed by saluting", "A maker of love charms", "A priest who emitted fire at night"],
+    ["Where were the osuang found?", "Among the Visayas Islands, not among the Tagalogs", "Only among the Tagalogs", "Only in Catanduanes", "Only in Laguna"],
+    ["How was a Tagalog chief buried?", "Beside his house, under a little porch, laid in a boat, with a slave guarding him", "Standing upright in a deep hole", "Burned on a pyre", "Thrown into the sea"],
+    ["How did the Aetas bury their dead?", "Upright in a deep hole, with half a coconut shell on the head as a shield", "Under a porch in a boat", "In the chief’s house", "At the top of a mountain"],
+    ["What were Maca and Casanaan?", "Maca was the place of rest for the just; Casanaan was a place of anguish", "Maca was the place of anguish; Casanaan was paradise", "Two idols of the harvest", "Two kinds of priests"],
+    ["How long did a pandot festival usually last, and what was the worship called?", "Four days; the worship was called nagaanitos", "Thirty days; the worship was called sibi", "One day; the worship was called catolonan", "Seven days; the worship was called sorihile"],
+    ["Why did the Tagalogs offer part of their cargo to crocodiles (buaya)?", "From fear of being harmed by them", "To please the dato", "To celebrate the new moon", "To heal the sick"],
+    ["What did the mancocolam do?", "Emitted fire from himself at night that could not be put out", "Predicted the future", "Helped the dying", "Made love charms from herbs"],
+    ["What was the power of the hocloban, found in Catanduanes?", "Killing whomever they chose by simply saluting or raising the hand", "Flying at night and eating human flesh", "Showing himself without head or entrails", "Predicting the future"],
+    ["What was the patianac?", "The belief that a woman who died in childbirth was punished and heard lamenting at night", "A ghost called a vibit", "A priest who helped the dying", "A festival for the new moon"],
+    ["How long did the festivities last when held among people of rank?", "Thirty days", "Four days", "One day", "Seven days"],
+    ["How did the Tagalogs determine the year?", "By the cultivation of the soil, the counting of moons, and the changes in the trees as they flower, bear fruit, and leaf", "By a fixed calendar of twelve months", "By the Spanish weeks", "By the reigns of the datos"],
+    ["What was Balatic?", "The Greater Bear", "The morning star", "The Pleiades", "The god of the harvest"],
+    ["Who was the bayoguin?", "A man whose nature inclined toward that of a woman", "A soothsayer who predicted the future", "A preacher who helped one to die", "A witch who killed by saluting"],
+    ["What was the power of the manyisalat?", "Applying remedies so that lovers abandoned and despised their own wives", "Causing fire to come from the body", "Flying and eating human flesh", "Predicting the future"],
+    ["What did the mangagayoma make?", "Love charms out of herbs, stones, and wood", "Idols in different shapes", "Boats for the dead", "Lamps for the festival"],
+    ["What did the silagan do, according to Plasencia?", "Tore out and ate the liver of anyone clothed in white", "Showed himself without head or entrails", "Emitted fire at night", "Helped the dying"],
+    ["What was the magtatangal said to do?", "Show himself at night without his head or entrails, which Plasencia considered a fable", "Fly and eat human flesh", "Heal the sick with herbs", "Ordain priestesses"],
+    ["What was placed in the boat of a dead chief in place of rowers?", "Animals, in pairs of male and female", "Slaves, in pairs", "Gold and jewels", "Idols called lic-ha"],
+    ["What did the Tagalogs call ghosts, as distinct from phantoms?", "Vibit", "Tigbalaang", "Sitan", "Patianac"]
+  ]}
+];
+
+const letters = ["A", "B", "C", "D"];
+const tabs = document.getElementById("tabs");
+const summary = document.getElementById("summary");
+const form = document.getElementById("quiz");
+let current = 0;
+let items = [];
+
+const shuffle = (list) => {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+};
+
+const sentence = (text) => (/[.?!]$/.test(text) ? text : text + ".");
+
+const renderTabs = () => {
+  tabs.innerHTML = lessons
+    .map((l, k) => `<button type="button" class="tab" data-k="${k}" aria-current="${k === current}">${l.name}<small>${l.title}</small></button>`)
+    .join("");
+};
+
+const renderQuiz = () => {
+  items = lessons[current].q.map(([q, a, ...wrong]) => ({ q, a, options: shuffle([a, ...wrong]) }));
+  summary.hidden = true;
+  form.classList.remove("locked");
+  form.innerHTML = `
+    <div class="heading">
+      <h2>${lessons[current].name}: ${lessons[current].title}</h2>
+      <p class="count">Answered <b id="count">0</b> of ${items.length}</p>
+    </div>
+    <ol>
+      ${items.map((it, n) => `
+        <li class="item" style="--i:${n}">
+          <fieldset>
+            <legend><span class="num">${n + 1}</span><span>${it.q}</span></legend>
+            <div class="choices">
+              ${it.options.map((o, j) => `
+                <label class="choice">
+                  <input type="radio" name="q${n}" value="${j}">
+                  <span class="key">${letters[j]}</span>
+                  <span>${sentence(o)}</span>
+                </label>`).join("")}
+            </div>
+            <p class="note" hidden></p>
+          </fieldset>
+        </li>`).join("")}
+    </ol>
+    <div class="actions">
+      <button type="submit" class="btn" id="submit" disabled>Submit answers</button>
+      <button type="button" class="btn quiet" id="clear">Clear answers</button>
+    </div>`;
+};
+
+const selectLesson = (k) => {
+  current = k;
+  renderTabs();
+  renderQuiz();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+tabs.addEventListener("click", (e) => {
+  const button = e.target.closest(".tab");
+  if (button) selectLesson(Number(button.dataset.k));
+});
+
+form.addEventListener("change", () => {
+  const answered = items.filter((_, n) => form.elements["q" + n].value !== "").length;
+  document.getElementById("count").textContent = answered;
+  document.getElementById("submit").disabled = answered < items.length;
+});
+
+form.addEventListener("click", (e) => {
+  if (e.target.id === "clear") renderQuiz();
+});
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  let right = 0;
+  items.forEach((it, n) => {
+    const fieldset = form.querySelectorAll("fieldset")[n];
+    const labels = fieldset.querySelectorAll(".choice");
+    const correct = it.options.indexOf(it.a);
+    const chosen = Number(form.elements["q" + n].value);
+    labels[correct].classList.add("is-correct");
+    if (chosen === correct) {
+      right++;
+    } else {
+      labels[chosen].classList.add("is-wrong");
+    }
+    fieldset.querySelectorAll("input").forEach((input) => (input.disabled = true));
+    const note = fieldset.querySelector(".note");
+    note.textContent = chosen === correct ? "Correct." : `Incorrect. The correct answer is ${letters[correct]}.`;
+    note.hidden = false;
+  });
+  form.classList.add("locked");
+  document.getElementById("submit").disabled = true;
+  const total = items.length;
+  const percent = Math.round((right / total) * 100);
+  const verdict = percent === 100 ? "Perfect score. Outstanding work!" : percent >= 80 ? "Great job! You are almost there." : percent >= 60 ? "Good effort. Review the items marked incorrect." : "Keep studying. Review the reading and try again.";
+  summary.innerHTML = `
+    <h2>${lessons[current].name} Results</h2>
+    <div class="stats">
+      <div class="stat ok"><strong>${right}</strong>Correct</div>
+      <div class="stat bad"><strong>${total - right}</strong>Wrong</div>
+      <div class="stat"><strong>${percent}%</strong>Score</div>
+    </div>
+    <div class="meter" role="img" aria-label="Score: ${percent} percent"><i id="meter"></i></div>
+    <p class="verdict">${verdict}</p>
+    <div class="actions"><button type="button" class="btn" id="retake">Retake this part</button></div>`;
+  summary.hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => (document.getElementById("meter").style.width = percent + "%")));
+  summary.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+summary.addEventListener("click", (e) => {
+  if (e.target.id === "retake") {
+    renderQuiz();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+});
+
+renderTabs();
+renderQuiz();
+</script>
+</body>
+</html>
